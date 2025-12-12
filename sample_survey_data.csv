@@ -1,0 +1,7 @@
+ResponseID,NPS_Score,Overall_Satisfaction,Agent_Mode_Rating,Code_Completion_Rating,Chat_Edit_Rating,Next_Edit_Suggestions_Rating,Model_Choice_Rating,Enterprise_Features_Rating,Performance_Rating,Ease_of_Use_Rating,What_Dont_You_Like,What_Would_You_Like_Added,General_Comments,User_Type,Experience_Level,Company_Size,Primary_Language
+1,9,5,4,5,4,4,5,4,5,4,Sometimes slow response,Better documentation,Great tool overall,Developer,Senior,Large,JavaScript
+2,7,4,3,4,5,3,4,3,4,5,Wish it was faster,More language support,Good for daily use,Developer,Mid,Medium,Python
+3,5,3,2,3,2,2,3,2,3,3,Too complicated interface,Simplify the UI,Needs improvement,Developer,Junior,Small,JavaScript
+4,8,5,5,5,5,5,5,5,5,5,,Add more integrations,Excellent product,Developer,Senior,Large,Python
+5,6,4,3,4,3,4,4,3,4,4,Occasional bugs,Better error messages,Generally satisfied,Developer,Mid,Medium,JavaScript
+

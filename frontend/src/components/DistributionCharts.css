@@ -1,0 +1,38 @@
+.distribution-charts {
+  margin-top: 2rem;
+}
+
+.distribution-charts h3 {
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  font-size: 1.3rem;
+}
+
+.chart-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.chart-section h4 {
+  margin-bottom: 1rem;
+  color: #555;
+  font-size: 1.1rem;
+  text-transform: capitalize;
+}
+
+.rating-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.chart-tooltip {
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
